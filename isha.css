@@ -123,8 +123,8 @@ nav a:hover {
 }
 
 .home-img img {
-    width: 280px;
-    height: 380px;
+    width: 230px;
+    height: 340px;
     object-fit: contain;
     object-position: center top;
     border-radius: 50%;
