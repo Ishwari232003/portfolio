@@ -421,3 +421,11 @@ nav a:hover {
 
 }
 
+@media (max-width: 768px) {
+    .home-img img {
+        width: 220px;
+        height: 300px;
+        object-fit: contain;
+        object-position: center;
+    }
+}
